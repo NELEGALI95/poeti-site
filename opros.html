@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Опрос для читателей</title>
+<style>
+.first { color: #8b00ff; font-size: 30px; }
+.second { color: #b22222; font-size: 20px; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h3>Опрос для читателей</h3>
+
+<form action="#" method="post">
+    
+    <p><b>Ваше имя:</b><br>
+    <input type="text" name="name" required></p>
+
+    <p><b>Email:</b><br>
+    <input type="email" name="email" required></p>
+
+    <p><b>Любимый поэт:</b><br>
+    <select name="favorite_poet" required>
+        <option value="">-- Выберите поэта --</option>
+        <option value="gogol">Гоголь</option>
+        <option value="lermontov">Лермонтов</option>
+        <option value="turgenev">Тургенев</option>
+        <option value="marshak">Маршак</option>
+        <option value="visocky">Высоцкий</option>
+        <option value="pushkin">Пушкин</option>
+    </select></p>
+
+    <p><b>Понравился ли вам сайт?</b><br>
+    <input type="radio" name="rating" value="yes" required> Да
+    <input type="radio" name="rating" value="no" required> Нет</p>
+
+    <p><b>Что необходимо улучшить?</b><br>
+    <input type="checkbox" name="improve" value="design"> Дизайн<br>
+    <input type="checkbox" name="improve" value="pisat"> Добавить писателей<br>
+    <input type="checkbox" name="improve" value="optim"> Оптимизацию</p>
+
+    <p><b>Ваш отзыв:</b><br>
+    <textarea name="comments" rows="3" cols="40"></textarea></p>
+
+    <p>
+    <input type="submit" value="Отправить">
+    </p>
+
+</form>
+
+</body>
+</html>
